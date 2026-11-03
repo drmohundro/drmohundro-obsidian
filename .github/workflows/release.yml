@@ -28,13 +28,6 @@ jobs:
         run: npm run build
 
       - name: Create release
-        uses: softprops/action-gh-release@v2
-        with:
-          files: |
-            main.js
-            manifest.json
-          name: Release ${{ github.ref_name }}
-          draft: false
-          prerelease: false
+        run: gh release create "$GITHUB_REF_NAME" main.js manifest.json --title "Release $GITHUB_REF_NAME"
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
