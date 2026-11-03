@@ -1,0 +1,10 @@
+{
+  "id": "drmohundro",
+  "name": "drmohundro",
+  "version": "0.1.0",
+  "minAppVersion": "1.5.0",
+  "description": "Personal grab bag of small Obsidian tweaks.",
+  "author": "David Mohundro",
+  "authorUrl": "https://mohundro.com",
+  "isDesktopOnly": false
+}
